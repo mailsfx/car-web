@@ -5,8 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luxury Car Deals</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js"></script>
-    <!-- font -->
+    <script src="js/script.js" defer></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -15,12 +14,11 @@
         <div class="logo">
             <img src="img/logotip.webp" alt="HK Logo">
         </div>
-        <!-- Добавляем кнопку бургера -->
-    <div class="burger" id="burger">
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
+        <div class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
         <nav class="nav-links">
             <a href="#" class="active">Home</a>
             <a href="#">Cars</a>
@@ -31,7 +29,6 @@
         <div class="nav-actions">
             <button class="btn-manage">Manage Booking</button>
         </div>
-
     </header>
 
     <main class="hero">
@@ -58,81 +55,229 @@
             </div>
         </section>
 
-        <section class="hero-image">
+        <div class="hero-image">
             <img src="img/car.webp" alt="Orange Mustang">
-            </div>
-        </section>
+        </div>
     </main>
+
     <section class="rent-section">
         <h2 class="section-title">Rent a Luxury Car</h2>
         
         <div class="category-grid">
-            <!-- Категория 1 -->
             <div class="category-card" style="background-image: url('img/supercar.png');">
                 <div class="card-overlay">
                     <h3>Supercars</h3>
-                    <a href="#" class="discover-link">Discover <span>&rsaquo;</span></a>
+                    <a href="#" class="discover-link">Discover <span>›</span></a>
                 </div>
             </div>
 
-            <!-- Категория 2 -->
             <div class="category-card" style="background-image: url('img/sportcar.png');">
                 <div class="card-overlay">
                     <h3>Sportcars</h3>
-                    <a href="#" class="discover-link">Discover <span>&rsaquo;</span></a>
+                    <a href="#" class="discover-link">Discover <span>›</span></a>
                 </div>
             </div>
 
-            <!-- Категория 3 -->
             <div class="category-card" style="background-image: url('img/suz.png');">
                 <div class="card-overlay">
                     <h3>SUV</h3>
-                    <a href="#" class="discover-link">Discover <span>&rsaquo;</span></a>
+                    <a href="#" class="discover-link">Discover <span>›</span></a>
                 </div>
             </div>
 
-            <!-- Категория 4 -->
             <div class="category-card" style="background-image: url('img/Mask.webp');">
                 <div class="card-overlay">
                     <h3>Supersuv</h3>
-                    <a href="#" class="discover-link">Discover <span>&rsaquo;</span></a>
+                    <a href="#" class="discover-link">Discover <span>›</span></a>
                 </div>
             </div>
         </div>
     </section>
+
     <section class="services-section">
-  <div class="container">
-    <h2 class="section-title">Our Other Services</h2>
-    
-    <div class="services-grid">
-      <!-- Card 1 -->
-      <div class="service-card">
-        <div class="image-wrapper">
-          <img src="img/4-1.png" alt="Private Charter">
-        </div>
-        <h3 class="card-title">Private Charter</h3>
-        <p class="card-text">Pinjam Mobil Rent also offers you discreet and speedy, transfers via helicopter or private planes.</p>
-      </div>
+        <div class="container">
+            <h2 class="section-title">Our Other Services</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="image-wrapper">
+                        <img src="img/4-1.png" alt="Private Charter">
+                    </div>
+                    <h3 class="card-title">Private Charter</h3>
+                    <p class="card-text">Pinjam Mobil Rent also offers you discreet and speedy, transfers via helicopter or private planes.</p>
+                </div>
 
-      <!-- Card 2 -->
-      <div class="service-card">
-        <div class="image-wrapper">
-          <img src="img/4-2.png" alt="Chauffer Driven">
-        </div>
-        <h3 class="card-title">Chauffer Driven Car Rentals</h3>
-        <p class="card-text">Our chauffers are professional drivers who provide a discreet, reliable punctual and professional service.</p>
-      </div>
+                <div class="service-card">
+                    <div class="image-wrapper">
+                        <img src="img/4-2.png" alt="Chauffer Driven">
+                    </div>
+                    <h3 class="card-title">Chauffer Driven Car Rentals</h3>
+                    <p class="card-text">Our chauffers are professional drivers who provide a discreet, reliable punctual and professional service.</p>
+                </div>
 
-      <!-- Card 3 -->
-      <div class="service-card">
-        <div class="image-wrapper">
-          <img src="img/4-3.png" alt="Wedding Car">
+                <div class="service-card">
+                    <div class="image-wrapper">
+                        <img src="img/4-3.png" alt="Wedding Car">
+                    </div>
+                    <h3 class="card-title">Wedding Car Rentals</h3>
+                    <p class="card-text">If you want to celebrate your wedding in style and elegance, choose one car from our luxury collection.</p>
+                </div>
+            </div>
         </div>
-        <h3 class="card-title">Wedding Car Rentals</h3>
-        <p class="card-text">If you want to celebrate your wedding in style and elegance, choose one car from our luxury collection.</p>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
+
+    <section class="popular-destinations">
+        <div class="container">
+            <h2 class="section-heading">Popular Destination <br> for Car Rentals</h2>
+
+            <div class="destinations-grid">
+                <div class="card">
+                    <img src="img/london.png" alt="London" class="card-img">
+                    <div class="card-info">
+                        <h3>London</h3>
+                        <p class="locations-text">Car hire in 75 pick-up locations</p>
+                        <div class="price-row">
+                            <img src="img/Front%20Car.png" alt="Car Icon" class="car-icon">
+                            <span>From $ 669,00 per day</span>
+                        </div>
+                        <a href="#" class="search-link">Search rental cars in London</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/madrid.png" alt="Madrid" class="card-img">
+                    <div class="card-info">
+                        <h3>Madrid</h3>
+                        <p class="locations-text">Car hire in 75 pick-up locations</p>
+                        <div class="price-row">
+                            <img src="img/Front%20Car.png" alt="Car Icon" class="car-icon">
+                            <span>From $ 799,00 per day</span>
+                        </div>
+                        <a href="#" class="search-link">Search rental cars in Madrid</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/paris.png" alt="Paris" class="card-img">
+                    <div class="card-info">
+                        <h3>Paris</h3>
+                        <p class="locations-text">Car hire in 75 pick-up locations</p>
+                        <div class="price-row">
+                            <img src="img/Front%20Car.png" alt="Car Icon" class="car-icon">
+                            <span>From $ 899,00 per day</span>
+                        </div>
+                        <a href="#" class="search-link">Search rental cars in Paris</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/dubai.png" alt="Dubai" class="card-img">
+                    <div class="card-info">
+                        <h3>Dubai</h3>
+                        <p class="locations-text">Car hire in 75 pick-up locations</p>
+                        <div class="price-row">
+                            <img src="img/Front%20Car.png" alt="Car Icon" class="car-icon">
+                            <span>From $ 669,00 per day</span>
+                        </div>
+                        <a href="#" class="search-link">Search rental cars in Dubai</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/roma.png" alt="Roma" class="card-img">
+                    <div class="card-info">
+                        <h3>Roma</h3>
+                        <p class="locations-text">Car hire in 75 pick-up locations</p>
+                        <div class="price-row">
+                            <img src="img/Front%20Car.png" alt="Car Icon" class="car-icon">
+                            <span>From $ 799,00 per day</span>
+                        </div>
+                        <a href="#" class="search-link">Search rental cars in Roma</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/jakarta.png" alt="Jakarta" class="card-img">
+                    <div class="card-info">
+                        <h3>Jakarta</h3>
+                        <p class="locations-text">Car hire in 75 pick-up locations</p>
+                        <div class="price-row">
+                            <img src="img/Front%20Car.png" alt="Car Icon" class="car-icon">
+                            <span>From $ 899,00 per day</span>
+                        </div>
+                        <a href="#" class="search-link">Search rental cars in Jakarta</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location-section">
+        <div class="container">
+            <h2 class="section-title">Location</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=..." 
+                    style="border:0; width: 100%; height: 500px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo-wrapper">
+                    <img src="img/logotip.webp" alt="HK Logo">
+                    <span class="brand-name">HKinvision</span>
+                </div>
+                <p class="brand-description">
+                    The World’s Best Luxury<br>
+                    Car’s Dealing Platform
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-group">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Product</a></li>
+                        <li><a href="#">Testimonial</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Services</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h3>Category</h3>
+                    <ul>
+                        <li><a href="#">Super Cars</a></li>
+                        <li><a href="#">Sport Cars</a></li>
+                        <li><a href="#">More Cars</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" class="social-link"><img src="img/facebook.png" alt="Facebook"></a>
+                <a href="#" class="social-link"><img src="img/instagram.png" alt="Instagram"></a>
+                <a href="https://www.youtube.com/@SJAI-0088" class="social-link"><img src="img/youtube.png" alt="YouTube"></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>©2022 HKInvestor. All right reserved</p>
+        </div>
+    </footer>
+
 </body>
 </html>

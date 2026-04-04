@@ -427,7 +427,391 @@ body {
   line-height: 1.6;
   font-weight: 400;
 }
+/* section-4 */
+.popular-destinations {
+  background-color: #000;
+  color: #fff;
+  padding: 80px 0;
+  font-family: 'Inter', sans-serif; /* Подойдет любой современный шрифт */
+}
 
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-heading {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 50px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background-color: #121212; /* Цвет карточки как на макете */
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+}
+
+/* Эффект при наведении на карточку */
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #1a1a1a;
+}
+
+.card-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  padding: 24px;
+}
+
+.card-info h3 {
+  font-size: 24px;
+  margin: 0 0 10px 0;
+}
+
+.locations-text {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Твоя иконка машины */
+.car-icon {
+  width: 18px;
+  height: auto;
+  opacity: 0.9;
+}
+
+.search-link {
+  color: #E3821F; /* Фирменный оранжевый */
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.search-link:hover {
+  color: #ff9d3d;
+  text-decoration: underline;
+}
+
+
+.location-section {
+    background-color: #000; /* Черный фон как на скрине */
+    padding: 80px 0;
+    color: #fff;
+    text-align: center;
+}
+
+.location-section .section-title {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    font-family: sans-serif;
+}
+
+.map-container {
+    width: 100%;
+    max-width: 1200px; /* Ограничиваем ширину, чтобы было как на макете */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 500px; /* Высота карты */
+    border-radius: 8px; /* Немного скруглим углы для стиля */
+    filter: grayscale(100%) invert(90%) contrast(90%); /* Опционально: делает карту темной под стиль сайта */
+}
+/* --- 1. Сброс стилей и базовые настройки --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* --- 2. Основной контейнер футера --- */
+.footer {
+    background-color: #1a1405; /* Темно-коричневый фон футера */
+    color: #ffffff;
+    padding-top: 80px;
+    width: 100%;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 20px 60px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* --- 3. Левая колонка (Бренд) --- */
+.footer-brand {
+    flex: 1;
+    min-width: 250px;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Логотип в круге */
+.brand-logo-img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    background-color: #f38a10; /* Оранжевый фон круга */
+    border-radius: 50%;
+    padding: 8px;
+    
+    /* ДЕЛАЕМ КАРТИНКУ ВНУТРИ БЕЛОЙ */
+    filter: brightness(0) invert(1); 
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.brand-description {
+    color: #b0b0b0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* --- 4. Навигационные колонки (Company, Support, Category) --- */
+.footer-links {
+    display: flex;
+    flex: 2;
+    justify-content: space-around;
+    min-width: 400px;
+}
+
+.link-group h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.link-group ul {
+    list-style: none;
+}
+
+.link-group ul li {
+    margin-bottom: 18px;
+}
+
+.link-group ul li a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.link-group ul li a:hover {
+    color: #f38a10;
+}
+
+/* --- 5. Колонка соцсетей (Картинки теперь белые) --- */
+.footer-socials {
+    flex: 0.5;
+    display: flex;
+    flex-direction: column;
+    min-width: 110px;
+    align-items: flex-start;
+}
+
+.social-link {
+    display: inline-block;
+    transition: opacity 0.3s ease;
+    line-height: 0;
+}
+
+.social-link:hover {
+    opacity: 0.7;
+}
+
+/* Общий стиль для всех белых логотипов соцсетей */
+.social-link img {
+    width: auto; /* Позволяем ширине быть авто, чтобы не искажать */
+    max-width: 120px; /* Ограничиваем максимальную ширину */
+    height: 55px; /* Фиксированная высота для выравнивания */
+    object-fit: contain;
+    object-position: left;
+    
+    /* МАГИЯ CSS: Делаем любую цветную картинку белой */
+    filter: brightness(0) invert(1);
+}
+
+/* Специфический стиль для YouTube (белая подложка на макете) */
+.social-link-youtube img {
+    background-color: #ffffff; /* Белый фон */
+    padding: 5px 10px; /* Отступы вокруг логотипа */
+    border-radius: 4px; /* Легкое закругление подложки */
+    height: 35px; /* Чуть выше из-за подложки */
+    
+    /* Убираем фильтр, так как лого YouTube уже должен быть на белом фоне */
+    filter: none; 
+}
+
+/* --- 6. Нижняя оранжевая панель --- */
+.footer-bottom {
+    background-color: #f38a10;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+}
+
+/* --- 7. Адаптивность --- */
+
+/* Планшеты (до 992px) */
+@media (max-width: 992px) {
+    .footer-links {
+        flex: 1 1 100%;
+        justify-content: flex-start;
+        gap: 50px;
+    }
+}
+
+/* Мобильные телефоны (до 768px) */
+@media (max-width: 768px) {
+    .footer {
+        padding-top: 50px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .logo-wrapper {
+        justify-content: center;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        min-width: unset;
+        gap: 30px;
+    }
+
+    .link-group h3 {
+        margin-bottom: 15px;
+    }
+
+    .link-group ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer-socials {
+        flex-direction: row; /* На мобильных в ряд */
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 30px;
+    }
+
+    .social-link img {
+        object-position: center;
+    }
+}
+
+/* 7. Адаптивность */
+@media (max-width: 992px) {
+    .footer-links {
+        justify-content: flex-start;
+        gap: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    .footer-links {
+        width: 100%;
+        min-width: 100%;
+        gap: 20px;
+        justify-content: space-between;
+    }
+    .footer-socials {
+        flex-direction: row;
+        width: 100%;
+        justify-content: center;
+        gap: 30px;
+    }
+}
+/* Адаптив для мобилок */
+@media (max-width: 768px) {
+    .location-section {
+        padding: 40px 0;
+    }
+    .location-section .section-title {
+        font-size: 32px;
+    }
+    .map-container iframe {
+        height: 350px;
+    }
+}
+/* Адаптив для средних экранов */
+@media (max-width: 1024px) {
+  .destinations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Адаптив для мобилок */
+@media (max-width: 650px) {
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-heading {
+    font-size: 32px;
+  }
+}
 /* Адаптив для маленьких экранов */
 @media (max-width: 768px) {
   .services-grid {
@@ -442,5 +826,80 @@ body {
     
     .category-card {
         height: 350px;
+    }
+}
+/* --- Адаптивность под мобильные устройства --- */
+
+/* Планшеты и небольшие ноутбуки (до 992px) */
+@media (max-width: 992px) {
+    .footer-container {
+        gap: 30px;
+    }
+    .footer-links {
+        flex: 1 1 100%; /* Ссылки занимают всю ширину, если не влезают */
+        justify-content: space-between;
+    }
+}
+
+/* Мобильные телефоны (до 768px) */
+@media (max-width: 768px) {
+    .footer {
+        padding-top: 40px;
+    }
+
+    .footer-container {
+        flex-direction: column; /* Все блоки в один столбец */
+        align-items: center;    /* Центрируем содержимое */
+        text-align: center;     /* Текст по центру */
+    }
+
+    .logo-wrapper {
+        justify-content: center; /* Центрируем логотип */
+    }
+
+    .footer-brand {
+        margin-bottom: 20px;
+    }
+
+    /* Колонки со ссылками на мобилках */
+    .footer-links {
+        flex-direction: column; /* Ссылки тоже в столбик */
+        align-items: center;
+        gap: 30px;
+        min-width: unset;
+    }
+
+    .link-group h3 {
+        margin-bottom: 15px;
+    }
+
+    .link-group ul li {
+        margin-bottom: 10px;
+    }
+
+    /* Соцсети на мобилках */
+    .footer-socials {
+        align-items: center; /* Центрируем иконки соцсетей */
+        margin-top: 20px;
+    }
+
+    .social-link img {
+        object-position: center; /* Картинка внутри блока теперь по центру */
+    }
+
+    /* Нижняя полоса */
+    .footer-bottom {
+        padding: 15px 10px;
+    }
+    
+    .footer-bottom p {
+        font-size: 14px; /* Чуть меньше текст копирайта */
+    }
+}
+
+/* Совсем маленькие экраны (до 480px) */
+@media (max-width: 480px) {
+    .brand-description {
+        font-size: 16px; /* Уменьшаем описание, чтобы не занимало много места */
     }
 }
